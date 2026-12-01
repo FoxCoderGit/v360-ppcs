@@ -1,0 +1,27 @@
+{
+  "snapshot_date": "2026-12-01",
+  "sha256": {
+    ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    ".github/workflows/tests.yml": "072b8b32855b5e0fbbe4f723ebe8fa0a080f1d2217e26b3386584851acfdbf6b",
+    ".gitignore": "579881006d5ebe0923bfe7c0444bb25534192292a9cdd5a0cd30e7d247716ae7",
+    "docs/protocol.md": "df4398762d775358ec2ccedaeebbb1645069112f78058b71a039e3ff68f21ff7",
+    "docs/quickstart.md": "30aa20047018595852f8719b444ed077ddd96fb27d04dfe3a4ce349a6e9c5661",
+    "pyproject.toml": "98baf64f0dc7ed42f6165efe7ccbe642b462715caff240e1a2d2c3d05bb00385",
+    "README.md": "d81ae056093ca56b5d5fef165d16087337aa499722f5cb2de6b53cb44d59a6bc",
+    "requirements.txt": "37b484db902b66118ca669553d1438cdb5bc8814d0eec3304938b13d305f47cf",
+    "SECURITY.md": "16da0a2c69c725cc1e6bf2567e6b4127e5085b769630e053cc7651073396c5d1",
+    "tests/test_v360_live.py": "e046d8a454a24199bbd46ff0c71c0f5e92aeb85bef6a0175daa857810263375e",
+    "tests/test_v360_protocol.py": "1995428c31afed8fa902e79a5de6588979f819af7d2aee56d1ddc3fc61a04f37",
+    "THIRD_PARTY.md": "e2b754df9a59a50a2ba60ae0c8fd4f781581b068c859a293a0d968e934191669",
+    "tools/check_publication.py": "35d2123f6205c0798164ca77cd46eb967ae9a99f52561e0eed650dc04d339bda",
+    "v360_client/__init__.py": "d07a8f43dadedee62babab9634234779991bad41ddf69b39801a11b804d2a4e1",
+    "v360_client/account.py": "02149165674949d96ff4409c49dfc004290fdff466378badeff0d57bd34d2642",
+    "v360_client/android_log_stub.S": "70f52e099f743f8bf84ecef6ac50c211f1e5dc5070aa73116fc3b1b5deac6c33",
+    "v360_client/live.py": "d9d66a0e5d1efb44e5e877621b6cc9673c457fa861301d9fe6548425bd3a914b",
+    "v360_client/native.py": "42a95d90b238a039cd3176b64648cf1dd70fe9f9d9bb7f24135765b97f43f37f",
+    "v360_client/ppcs_bridge.S": "8e6b083f11138ebce38e8ac80a89940b7e5062f5c48924588b7fc808afa54569",
+    "v360_client/protocol.py": "2fe662a682223f979cd062b3cdd92d0aa8d561025bec313dab464818b052a82b",
+    "v360_client/runtime_probe.S": "da070b51cd3af0311a82b6bf8cf384ca2381b821f6358357c14434ed436fa93e",
+    "VALIDATION.md": "39867941919b272c658656069cfaa810264648b4b5f5e3dcc16e5e037c9895b4"
+  }
+}
