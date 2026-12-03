@@ -27,8 +27,19 @@ python -m pip install -e .
 python -m unittest discover -s tests -p 'test_*.py'
 ```
 
-21 офлайн-тест: границы пакетов, фрагментация, AES, отказ входа,
-ожидание ключевого кадра, watchdog при продолжающемся аудио и повторный сеанс.
+25 офлайн-тестов покрывают границы пакетов, фрагментацию, AES, отказ входа,
+ожидание ключевого кадра, watchdog при продолжающемся аудио, повторный сеанс,
+разбор страницы SD и сохранение исходного видео.
+
+Подготовив runtime и закрытый профиль из быстрого старта, можно сделать
+короткий захват на Linux из корня репозитория:
+
+```bash
+python -m client --profile /private/camera.json --output sample.es --seconds 15
+```
+
+Программа выводит подтверждённый кодек и число принятых кадров.
+Файл содержит исходный видеопоток без аудио.
 
 - [Подключение, runtime и пример live-клиента](docs/quickstart.md).
 - [Аккаунт, протокол, RPC и временные метки](docs/protocol.md).
@@ -42,3 +53,23 @@ Android ARM64 runtime. Эти бинарники и ключи производ�
 
 APK SHA-256: `0092e5f235768731f6a78383bbef26de865e412c6a83faafc8c89e21817ab53d`.
 В репозитории нет реальных ID, аккаунтов, ключей, записей и личных адресов сервера.
+
+## Спецификация по разделам
+
+- [Архитектура](docs/01-overview.md)
+- [Облачный API](docs/02-cloud-api.md)
+- [Авторизация](docs/03-authentication.md)
+- [Криптография](docs/04-cryptography.md)
+- [Транспорт](docs/05-transport.md)
+- [Форматы пакетов](docs/06-packet-format.md)
+- [Видео](docs/07-video.md)
+- [Аудио](docs/08-audio.md)
+- [Каталог команд](docs/09-commands.md)
+- [Записи SD](docs/10-sd-recordings.md)
+- [Настройки устройства](docs/11-device-settings.md)
+- [События](docs/12-events.md)
+- [Переподключение](docs/13-reconnection.md)
+- [Коды ошибок](docs/14-error-codes.md)
+- [Совместимость](docs/15-compatibility.md)
+- [Результаты проверок](docs/16-validation.md)
+- [Неизвестные части](docs/17-unknowns.md)
