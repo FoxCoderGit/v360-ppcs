@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="v360-ppcs banner" width="100%"></p>
 
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <h1 align="center">V360 Pro PPCS Client</h1>
 
 <p align="center">Experimental independent Python client for V360 Pro PPCS cameras: live H.264/G.711 via your own ARM64 PPCS runtime.</p>
